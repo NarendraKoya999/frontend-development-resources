@@ -118,6 +118,7 @@ AI is now a core skill for every frontend developer. These resources cover build
 - [Frontend Mentor Challenges](https://www.frontendmentor.io/challenges) 💪
 - [CodeWars JavaScript Kata](https://www.codewars.com/) 🥋
 - [LeetCode Front-End Challenges](https://leetcode.com/problemset/all/?topic=front-end) 🏆
+- [JSPrep Pro Interview Practice](https://jsprep.pro/) 🎯
 
 ---
 
